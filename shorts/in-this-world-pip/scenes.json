@@ -1,0 +1,241 @@
+{
+  "title": "In this world, you grow every time someone says your name",
+  "style": "Roblox-style 3D game render. Blocky avatar characters with square heads, smooth glossy plastic skin, simple cartoon faces with big expressive eyes and mouths, chunky rectangular arms and legs. Cozy, colorful low-poly Roblox world with soft global illumination, bright saturated colors and gentle depth of field. Vertical 9:16 frame. No text, no letters, no UI, no watermark.",
+  "characters": {
+    "pip": "Pip: a tiny blocky Roblox boy only as tall as a soda can, light tan plastic skin, messy chestnut-brown blocky hair with a cowlick, big round brown eyes, oversized mustard-yellow hoodie with a small white star patch on the chest, navy shorts, red sneakers.",
+    "max": "Max: a giant blocky Roblox teenage boy, four times taller than everyone else, spiky platinum-blond hair, black sunglasses, red varsity jacket with white sleeves.",
+    "mom": "Pip's mom: a normal-sized blocky Roblox woman with a warm smile, dark brown hair in a bun and a sage-green cardigan."
+  },
+  "scenes": [
+    {
+      "id": 1, "start": 0.0, "end": 3.5,
+      "narration": "In this world… you grow every time someone says your name.",
+      "captions": ["IN THIS", "WORLD…", "YOU GROW", "EVERY TIME", "SOMEONE SAYS", "YOUR NAME"],
+      "screen": "A school hallway seen from the floor. Tiny Pip stands next to one enormous sneaker that belongs to a giant just out of frame.",
+      "shot": "Low-angle wide (worm's-eye)",
+      "expression": "Pip stares straight up, eyes huge, nervous gulp.",
+      "chars": ["pip"],
+      "prompt": "Worm's-eye low-angle wide shot on the polished floor of a bright Roblox school hallway with colorful lockers. Pip stands small in the lower third next to one enormous white-and-red sneaker that is taller than him, belonging to a giant just out of frame. Pip looks straight up with wide, nervous eyes and a small gulping mouth. Blurred legs of other blocky students in the background."
+    },
+    {
+      "id": 2, "start": 3.5, "end": 5.5,
+      "narration": "That's Max.",
+      "captions": ["THAT'S", "MAX."],
+      "screen": "Max is so tall he has to hunch under the hallway ceiling. He flashes a peace sign at the fans around his ankles.",
+      "shot": "Low-angle wide",
+      "expression": "Max: smug grin, peace sign.",
+      "chars": ["max"],
+      "prompt": "Low-angle wide shot of Max, so tall that he hunches under the ceiling of a bright Roblox school hallway, flashing a peace sign with a smug grin while a crowd of normal-sized students gathers around his ankles."
+    },
+    {
+      "id": 3, "start": 5.5, "end": 8.0,
+      "narration": "Everyone says his name. All day long.",
+      "captions": ["EVERYONE", "SAYS HIS", "NAME", "ALL DAY"],
+      "screen": "A crowd of students cheers up at Max with phones raised.",
+      "shot": "Medium-wide, from behind the crowd",
+      "expression": "Students starstruck, shouting his name.",
+      "chars": ["max"],
+      "prompt": "Medium-wide shot from behind a crowd of cheering blocky Roblox students who hold up phones and shout upward with open mouths and starstruck faces. Max's giant legs and red varsity jacket fill the top of the frame. Confetti, school banners, warm light."
+    },
+    {
+      "id": 4, "start": 8.0, "end": 10.0,
+      "narration": "And that's me.",
+      "captions": ["AND THAT'S", "ME."],
+      "screen": "Pip stands next to a yellow pencil lying on the floor and is barely taller than it.",
+      "shot": "Floor-level close-up (hero shot / character reference)",
+      "expression": "Small awkward wave, forced shy smile.",
+      "chars": ["pip"],
+      "prompt": "Floor-level close-up hero shot of Pip standing on a classroom floor beside a yellow pencil lying on its side. He gives a small awkward wave with a shy, forced smile. Full body visible and centered, facing the camera, soft bokeh of desk and chair legs behind him."
+    },
+    {
+      "id": 5, "start": 10.0, "end": 12.5,
+      "narration": "Nobody says my name. Not even my teacher.",
+      "captions": ["NOBODY", "SAYS MY", "NAME", "NOT EVEN", "MY TEACHER"],
+      "screen": "The teacher points down at Pip, who sits at a matchbox desk on top of a normal desk.",
+      "shot": "Over-the-shoulder (from the teacher)",
+      "expression": "Teacher bored and squinting; Pip deflated.",
+      "chars": ["pip"],
+      "prompt": "Over-the-shoulder shot from behind a blocky Roblox teacher in a brown sweater vest who points a finger down at Pip. Pip sits at a tiny desk made from a matchbox on top of a normal classroom desk. The teacher squints, bored; Pip slumps with a deflated, sad face. Colorful classroom, green chalkboard, afternoon light."
+    },
+    {
+      "id": 6, "start": 12.5, "end": 15.0,
+      "narration": "Only my mom says it.",
+      "captions": ["ONLY", "MY MOM", "SAYS IT"],
+      "screen": "In a cozy kitchen at night, Mom holds Pip in her palm at eye level.",
+      "shot": "Medium close-up",
+      "expression": "Mom loving; Pip smiles softly.",
+      "chars": ["pip", "mom"],
+      "prompt": "Medium close-up in a cozy, warmly lit Roblox kitchen at night. Pip's mom holds Pip gently in the palm of her hand at eye level and smiles at him lovingly; Pip smiles back softly. Warm lamp light, soft bokeh."
+    },
+    {
+      "id": 7, "start": 15.0, "end": 18.0,
+      "narration": "“Goodnight, Pip.” That's why I'm even this tall.",
+      "captions": ["“GOODNIGHT,", "PIP”", "THAT'S WHY", "I'M EVEN", "THIS TALL"],
+      "screen": "Pip is tucked into a matchbox bed. Mom pulls up a sock blanket with one fingertip.",
+      "shot": "Top-down close-up",
+      "expression": "Pip sleepy and content.",
+      "chars": ["pip", "mom"],
+      "prompt": "Top-down close-up of Pip tucked into a tiny bed made from a matchbox, with a sock as his blanket, on a nightstand beside a lamp. Pip's mom's large blocky hand gently pulls the blanket up with one fingertip. Pip is sleepy and content, eyes half closed. Warm night-light glow, cozy bedroom."
+    },
+    {
+      "id": 8, "start": 18.0, "end": 20.5,
+      "narration": "So I tried everything.",
+      "captions": ["SO I", "TRIED", "EVERYTHING"],
+      "screen": "Pip stands on a wobbly stack of textbooks, waving both arms; the class ignores him.",
+      "shot": "Wide",
+      "expression": "Pip eager and determined; classmates oblivious.",
+      "chars": ["pip"],
+      "prompt": "Wide shot of a busy Roblox classroom. Pip stands on top of a tall, wobbly stack of textbooks on a desk, waving both arms high above his head for attention, while the blocky classmates around him chat and look at their phones, ignoring him. Pip's face is eager and determined. Sunny windows."
+    },
+    {
+      "id": 9, "start": 20.5, "end": 23.0,
+      "narration": "I even ran for class president.",
+      "captions": ["I RAN FOR", "PRESIDENT"],
+      "screen": "Pip stands at a podium behind a microphone bigger than he is. The auditorium is almost empty.",
+      "shot": "Wide",
+      "expression": "Pip hopeful, arms open; the two people in the audience are asleep.",
+      "chars": ["pip"],
+      "prompt": "Wide shot of a school auditorium stage under a spotlight. Pip stands on a wooden podium behind a microphone that is bigger than he is, arms spread wide, hopeful smile. The rows of seats are almost empty and the only two students there are asleep. Red curtains, dust floating in the spotlight."
+    },
+    {
+      "id": 10, "start": 23.0, "end": 25.0,
+      "narration": "Zero votes.",
+      "captions": ["ZERO", "VOTES."],
+      "screen": "Pip sits alone on the edge of the stage beside an empty glass ballot box as the spotlight fades.",
+      "shot": "Reaction close-up",
+      "expression": "Crushed: trembling lip, teary eyes.",
+      "chars": ["pip"],
+      "prompt": "Close-up reaction shot of Pip sitting on the edge of a stage beside an empty glass ballot box as the spotlight fades. His lip trembles, his big eyes are glossy with tears and his shoulders slump. Dim blue lighting."
+    },
+    {
+      "id": 11, "start": 25.0, "end": 27.5,
+      "narration": "Then, at the school assembly…",
+      "captions": ["THEN", "AT THE", "ASSEMBLY…"],
+      "screen": "In a packed gym, Max stands up to wave and his head smashes through the ceiling.",
+      "shot": "Wide",
+      "expression": "Students gasp, hands on cheeks.",
+      "chars": ["max"],
+      "prompt": "Wide shot inside a packed Roblox school gym with colorful bleachers. Max stands up to wave and his head smashes up through the ceiling tiles as debris and dust fall. Hundreds of blocky students below gasp with their hands on their cheeks and their mouths wide open. Dynamic and chaotic."
+    },
+    {
+      "id": 12, "start": 27.5, "end": 29.5,
+      "narration": "Max got stuck.",
+      "captions": ["MAX GOT", "STUCK"],
+      "screen": "Outside, Max's giant head pokes out of the gym roof, sunglasses crooked, birds circling.",
+      "shot": "Close-up (exterior)",
+      "expression": "Max panicking, crying, mouth wide open.",
+      "chars": ["max"],
+      "prompt": "Close-up exterior shot of a flat school gym roof under a bright blue sky. Max's giant head and shoulders poke up through a jagged hole in the roof, stuck tight, sunglasses knocked crooked. He panics, tears flying, mouth wide open in a scream. A few birds circle his head. Comedic."
+    },
+    {
+      "id": 13, "start": 29.5, "end": 32.0,
+      "narration": "Nobody could reach him… except me.",
+      "captions": ["NOBODY", "COULD REACH", "HIM…", "EXCEPT ME"],
+      "screen": "Pip crawls through a metal air vent with a tiny flashlight.",
+      "shot": "Medium (inside the vent, Pip crawling toward the camera)",
+      "expression": "Brave and determined.",
+      "chars": ["pip"],
+      "prompt": "Medium shot inside a narrow metal air vent. Pip crawls toward the camera holding a tiny glowing flashlight whose beam lights up dust in the air. Brave, determined face with lowered eyebrows. Dark blue shadows with a warm flashlight glow."
+    },
+    {
+      "id": 14, "start": 32.0, "end": 34.5,
+      "narration": "I climbed all the way up…",
+      "captions": ["I CLIMBED", "ALL THE", "WAY UP…"],
+      "screen": "On the roof, Pip pulls with all his strength on the bent beam that has snagged Max's collar.",
+      "shot": "Close-up action",
+      "expression": "Straining, gritted teeth.",
+      "chars": ["pip", "max"],
+      "prompt": "Close-up action shot on the school roof. Pip braces his red sneakers and pulls with all his strength on a bent metal roof beam that has snagged the collar of Max's red varsity jacket; Max's giant cheek and crooked sunglasses fill the background. Pip strains with gritted teeth and squeezed-shut eyes. Blue sky, bright sun flare."
+    },
+    {
+      "id": 15, "start": 34.5, "end": 36.5,
+      "narration": "…and set him free!",
+      "captions": ["AND SET", "HIM FREE!"],
+      "screen": "Seen through the hole in the roof: Max lands safely back in the gym and the crowd cheers. Pip pumps his fist at the edge of the hole.",
+      "shot": "Wide (top-down through the roof)",
+      "expression": "Crowd cheering, Max relieved, Pip triumphant.",
+      "chars": ["pip", "max"],
+      "prompt": "Wide top-down shot looking through a hole in a gym roof. Max sits safely back on the gym floor with a relieved face while a crowd of blocky students cheers with their arms in the air. In the foreground at the edge of the hole, tiny Pip pumps his fist in victory. Dust sparkles in the sunbeams."
+    },
+    {
+      "id": 16, "start": 36.5, "end": 39.0,
+      "narration": "Everyone yelled: “WHO DID THAT?!”",
+      "captions": ["EVERYONE", "YELLED", "“WHO", "DID THAT?!”"],
+      "screen": "The crowd points in every direction, searching for the hero.",
+      "shot": "Medium-wide on the crowd",
+      "expression": "Amazed and confused.",
+      "chars": ["max"],
+      "prompt": "Medium-wide shot of an excited crowd of blocky Roblox students in a gym. They point in different directions and look around in amazement and confusion, mouths open and eyebrows raised. Max sits among them, also looking around. Bright gym lights."
+    },
+    {
+      "id": 17, "start": 39.0, "end": 42.0,
+      "narration": "So I grabbed the mic… “My name is Pip.”",
+      "captions": ["SO I GRABBED", "THE MIC", "“MY NAME", "IS PIP”"],
+      "screen": "Pip stands on top of the microphone on the gym stage under a single spotlight.",
+      "shot": "Close-up",
+      "expression": "Nervous but brave, small hopeful smile, blushing.",
+      "chars": ["pip"],
+      "prompt": "Close-up of Pip standing on top of a microphone on a gym stage, hugging the mic and speaking into it, lit by a single bright spotlight with the dark crowd blurred below. Nervous but brave, a small hopeful smile and blushing cheeks."
+    },
+    {
+      "id": 18, "start": 42.0, "end": 44.5,
+      "narration": "And the whole school chanted it.",
+      "captions": ["THE WHOLE", "SCHOOL", "CHANTED IT"],
+      "screen": "The whole gym is on its feet chanting, fists pumping; Max cheers loudest.",
+      "shot": "Wide",
+      "expression": "Ecstatic.",
+      "chars": ["max"],
+      "prompt": "Wide shot of the whole gym crowd of blocky Roblox students on their feet chanting, fists pumping in the air, mouths wide open with joy, Max cheering the loudest. Confetti falling, stage lights sweeping."
+    },
+    {
+      "id": 19, "start": 44.5, "end": 47.0,
+      "narration": "I grew… and grew.",
+      "captions": ["I GREW…", "AND GREW"],
+      "screen": "Pip is now normal kid size, glowing with sparkles, his hoodie stretching.",
+      "shot": "Medium",
+      "expression": "Amazed laugh, staring at his own hands.",
+      "chars": ["pip"],
+      "prompt": "Medium shot of Pip on a gym stage, now grown to the size of a normal kid and glowing with golden sparkles as he grows, his mustard-yellow hoodie stretching. He stares at his own hands with an amazed, laughing face. Students behind him stare up in awe."
+    },
+    {
+      "id": 20, "start": 47.0, "end": 49.0,
+      "narration": "Then the video went viral.",
+      "captions": ["THEN IT", "WENT VIRAL"],
+      "screen": "A hand holds a phone playing the clip of Pip, with hearts and notifications bursting out of the screen.",
+      "shot": "Insert close-up",
+      "expression": "(Pip on the phone screen, smiling.)",
+      "chars": ["pip"],
+      "prompt": "Insert close-up of a blocky Roblox hand holding a smartphone. The screen plays a video of Pip on the stage, and dozens of red hearts and glowing notification bubbles burst out of the screen. Blurred bedroom background."
+    },
+    {
+      "id": 21, "start": 49.0, "end": 51.5,
+      "narration": "Millions of people said my name.",
+      "captions": ["MILLIONS", "SAID MY", "NAME"],
+      "screen": "Pip towers over the school with his head near the clouds. Max looks tiny next to his sneaker.",
+      "shot": "Wide",
+      "expression": "Laughing, but starting to worry.",
+      "chars": ["pip", "max"],
+      "prompt": "Wide shot of a Roblox school and town. Pip is now a giant, far taller than the school building, standing in the parking lot with his head level with the clouds; Max looks tiny next to Pip's red sneaker. Pip's face is half laughing, half starting to worry. Bright afternoon sky."
+    },
+    {
+      "id": 22, "start": 51.5, "end": 54.5,
+      "narration": "Now I'm above the clouds… and I can't stop.",
+      "captions": ["NOW I'M", "ABOVE THE", "CLOUDS…", "I CAN'T", "STOP"],
+      "screen": "Pip's head and shoulders rise out of a sea of clouds at sunset as a tiny airplane flies past his ear.",
+      "shot": "Extreme wide",
+      "expression": "Scared and alone, one tear.",
+      "chars": ["pip"],
+      "prompt": "Extreme wide shot above a sea of fluffy clouds at sunset. Pip's head and shoulders rise out of the clouds like a mountain while a tiny airplane flies past his ear. He looks around, scared and alone, one tear rolling down his cheek. Pink and orange sky, the first stars appearing."
+    },
+    {
+      "id": 23, "start": 54.5, "end": 58.0,
+      "narration": "So please… whatever you do… DON'T comment my name.",
+      "captions": ["SO PLEASE…", "DON'T", "COMMENT", "MY NAME."],
+      "screen": "Pip, now in space with the Earth below, looks straight into the camera and begs.",
+      "shot": "Extreme close-up, eyes to camera",
+      "expression": "Pleading: hands pressed together, glossy teary eyes.",
+      "chars": ["pip"],
+      "prompt": "Extreme close-up of Pip's face in space, with the curve of the Earth below and stars around him. He looks straight into the camera with his hands pressed together, pleading, big glossy eyes full of tears and eyebrows raised. Cinematic rim light."
+    }
+  ]
+}
